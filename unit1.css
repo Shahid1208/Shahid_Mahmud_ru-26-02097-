@@ -1,0 +1,6 @@
+
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; font-family: Verdana, sans-serif; line-height: 1.6; background: #e8f1f2; color: #17324d; }
+h1, h2 { font-family: Georgia, serif; color: #0b5563; }
+
+.box { max-width: 600px; margin: 20px auto; padding: 25px; background: white; border-top: 8px solid #0b5563; border-radius: 8px; }

@@ -1,0 +1,11 @@
+/* Sabhi elements ke liye box size aasan banata hai */
+
+body { margin: 0; padding: 20px; font-family: Verdana, sans-serif; line-height: 1.6; background: #e8f1f2; color: #17324d; }
+h1, h2 { font-family: Georgia, serif; color: #0b5563; }
+
+.box { max-width: 600px; margin: 20px auto; padding: 25px; background: white; border-top: 8px solid #0b5563; border-radius: 8px; }
+
+label { display: block; margin-top: 12px; }
+input { width: 100%; padding: 10px; border: 1px solid #789; border-radius: 4px; font: inherit; }
+button { margin: 15px 8px 0 0; padding: 10px 18px; border: 0; border-radius: 4px; background: #0b5563; color: white; font: inherit; cursor: pointer; }
+button:hover { background: #17324d; }
